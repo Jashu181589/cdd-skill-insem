@@ -1,0 +1,5 @@
+1) Jenkins build job using Java Application
+2) Cucumber automated testing
+3) Container from pre built - nginix, hello world
+4)Run to delete docker
+5) integrate GitHub with jenkkins
